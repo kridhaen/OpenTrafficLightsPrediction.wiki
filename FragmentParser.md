@@ -1,0 +1,1 @@
+The FragmentParser is used to parse the traffic light observations in Linked Data Fragments.
